@@ -1,0 +1,16 @@
+{
+  "name": "minecraft-ws-tcp-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A WebSocket-to-TCP relay for browser-based Minecraft clients",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
